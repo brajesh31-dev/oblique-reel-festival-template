@@ -1,0 +1,2 @@
+# Accessibility
+Semantic sections, skip navigation, accessible native search/select controls and dialog, focus return, visible focus, active state via aria-pressed and live result/plan feedback. Native keyboard and Escape for film details; reduced motion avoids scroll and hover transitions. Responsive rows and programme layout. Test with screen reader, mobile and zoom before commercial use. No formal compliance certification.
