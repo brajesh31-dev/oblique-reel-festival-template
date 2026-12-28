@@ -1,0 +1,1 @@
+Oblique Reel is a static fictional cinema-weekend template with six original illustrative film concepts, local plan and UTC calendar export. No tickets or reservations. MIT original code. See README and ASSETS.md.
